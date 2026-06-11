@@ -1,0 +1,45 @@
+{
+  "heading": "G8_How To Write a Diary",
+  "topics": [
+    {
+      "heading": "How To Write a Diary",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence with the word “Enervating”",
+          "text_area": "",
+          "answer": ["The enervating heat of the desert drained every ounce of strength from the travellers."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence with the word “Ruminating”",
+          "text_area": "",
+          "answer": ["He spent the twilight hours ruminating on the fragility of time."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence with the word “Careening” ",
+          "text_area": "",
+          "answer": ["The truck came careening down the icy slope, its tyres skidding sideways as the driver fought to regain control."]
+        },
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "Read the following to create a diary entry:<br>1. When walking back after your daily run, you found a wallet lying on the road, and like a good Samaritan, you handed it over to a policeman.<br>End with a self-reflection while addressing your future self. <br>(Word limit 100–150 words)",
+          "text_area": "",
+          "answer": [""]
+        },
+        {
+          "questionNo": 5,
+          "type": "long",
+          "question": "Read the following to create a diary entry:<br> 2. You wanted to watch the premiere of your favourite TV show, but you overslept and missed it. <br>Use any of the writing techniques discussed.<br>(Word limit 100–150 words)",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
